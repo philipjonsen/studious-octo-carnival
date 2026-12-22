@@ -1,0 +1,88 @@
+{
+  "magic": "E!vIA5L86J2I",
+  "timestamp": "2026-12-22T05:15:04.943697+00:00",
+  "repo": "philipjonsen/studious-octo-carnival",
+  "labels": [
+    {
+      "name": "accessibility",
+      "description": "Barrier affecting people with disabilities",
+      "color": "f143ab"
+    },
+    {
+      "name": "bug",
+      "description": "Something isn't working",
+      "color": "d73a4a"
+    },
+    {
+      "name": "documentation",
+      "description": "Improvements or additions to documentation",
+      "color": "0075ca"
+    },
+    {
+      "name": "duplicate",
+      "description": "This issue or pull request already exists",
+      "color": "cfd3d7"
+    },
+    {
+      "name": "enhancement",
+      "description": "New feature or request",
+      "color": "a2eeef"
+    },
+    {
+      "name": "good first issue",
+      "description": "Good for newcomers",
+      "color": "7057ff"
+    },
+    {
+      "name": "help wanted",
+      "description": "Extra attention is needed",
+      "color": "008672"
+    },
+    {
+      "name": "invalid",
+      "description": "This doesn't seem right",
+      "color": "e4e669"
+    },
+    {
+      "name": "question",
+      "description": "Further information is requested",
+      "color": "d876e3"
+    },
+    {
+      "name": "wontfix",
+      "description": "This will not be worked on",
+      "color": "ffffff"
+    }
+  ],
+  "issues": [],
+  "pulls": [
+    {
+      "number": 1,
+      "id": "PR_kwDOVq9OZ88AAAABYY1wFQ",
+      "title": "Fix archive draft source filename",
+      "url": "https://github.com/philipjonsen/studious-octo-carnival/pull/1",
+      "state": "MERGED",
+      "author": "philipjonsen",
+      "authorAssociation": "OWNER",
+      "assignees": [],
+      "labels": [],
+      "body": "## Summary\n\nThis fixes the failed **Archive Issues and Pull Requests** GitHub Actions job.\n\nThe **Update Archive** step ran `martinthomson/i-d-template` with `make: archive`. It failed because the Internet-Draft source had been renamed to a UUID-like filename, so the template tool found no `draft-*.md`, `draft-*.xml`, or `draft-*.org` file:\n\n`lib/id.mk:10: *** Create a draft file before running make.  Stop.`\n\n## Fix\n\n- Rename the draft source back to `draft-philipjonsen-protocol.md`.\n- Update `docname` to `draft-philipjonsen-protocol-latest` so the filename and draft metadata match.\n\nThe archive target now identifies the draft instead of stopping on the missing-draft guard.",
+      "createdAt": "2026-12-20T03:43:32Z",
+      "updatedAt": "2026-12-20T03:44:29Z",
+      "baseRepository": "philipjonsen/studious-octo-carnival",
+      "baseRefName": "main",
+      "baseRefOid": "0b949f2798ae6d71ad48ef04afce07c70c6f66d7",
+      "headRepository": "philipjonsen/studious-octo-carnival",
+      "headRefName": "fix/archive-draft-filename",
+      "headRefOid": "91ec68d6dcd81606683300bcfffe2cc3ffea5dea",
+      "closedAt": "2026-12-20T03:44:29Z",
+      "mergedAt": "2026-12-20T03:44:29Z",
+      "mergedBy": "philipjonsen",
+      "mergeCommit": {
+        "oid": "ccf584cc4975893a6b418af01ecfad4ea5e71dae"
+      },
+      "comments": [],
+      "reviews": []
+    }
+  ]
+}
